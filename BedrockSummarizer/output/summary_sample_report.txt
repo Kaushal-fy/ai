@@ -1,0 +1,70 @@
+# Analysis of Check Point's 2021 Cyber Security Report
+
+## Executive Summary
+
+The Check Point 2021 Security Report provides a comprehensive overview of the cyber threat landscape in 2020, highlighting major cyber events, emerging trends, and statistical analysis of global malware activities. The report emphasizes how the COVID-19 pandemic accelerated digital transformation while simultaneously creating new cybersecurity challenges. Key findings include the rise of double extortion ransomware, increased attacks on healthcare organizations, exploitation of remote access vulnerabilities, and the significant SolarWinds supply chain attack.
+
+## Key Cyber Security Trends of 2020
+
+### 1. SolarWinds Supply Chain Attack
+- Discovered in December 2020, affecting approximately 18,000 customers
+- Attackers added a backdoor ("Sunburst") to SolarWinds Orion software
+- Targeted high-value entities including government agencies and technology companies
+- Demonstrated sophisticated techniques to move from on-premise networks to cloud environments
+- Leveraged authentication systems to access cloud-based services without raising suspicions
+
+### 2. Vishing (Voice Phishing) Resurgence
+- Voice phishing attacks became more sophisticated and targeted
+- Professional cybercriminal groups offered vishing attacks for hire
+- Used to bypass Two-Factor Authentication (2FA)
+- Notable examples include the Twitter hack in July 2020 and GoDaddy breach
+- APT groups like Iranian Charming Kitten and North Korean Lazarus incorporated vishing into their attack strategies
+
+### 3. Double Extortion Ransomware
+- Combines traditional file encryption with data exfiltration
+- Threatens to publish stolen data if ransom isn't paid
+- Nearly 50% of ransomware cases in Q3 2020 included threats to release stolen data
+- Average ransom payment increased to $233,817 (up 30% from Q2 2020)
+- Notable victims included Equinix, K-Electric, Sopra Steria, Capcom, and Campari Group
+
+### 4. Healthcare Sector Targeting
+- Healthcare became the most targeted industry in the US (71% increase in attacks)
+- Global increase of 45% in attacks on healthcare organizations in late 2020
+- Despite early promises from some threat groups to avoid healthcare targets during the pandemic
+- Institutions involved in COVID-19 treatment and vaccine development were specifically targeted
+- Both financially motivated cybercriminals and nation-state actors participated in these attacks
+
+### 5. Thread Hijacking Techniques
+- Emotet and Qbot malware leveraged email thread hijacking for distribution
+- After infecting a victim, attackers used stolen email conversations to spread malware
+- Made phishing more convincing by appearing as replies to legitimate conversations
+- Emotet targeted Quebec's Department of Justice using this technique
+- Qbot added an "email collector" module to hijack Microsoft Outlook email threads
+
+### 6. Remote Access Vulnerabilities
+- Shift to remote work led to increased attacks on remote access technologies
+- RDP became the most popular intrusion vector for ransomware
+- Nearly a million attack attempts against RDP connections observed daily
+- Significant increase in exploitation of vulnerabilities in remote connection products
+- Nation-backed threat groups like Fox Kitten and APT 41 exploited these vulnerabilities
+
+### 7. Mobile Threats Evolution
+- COVID-19 dominated the mobile threat landscape with malicious apps
+- Growth in banking Trojan malware families (Ghimob, EventBot, ThiefBot, BlackRock)
+- APT groups continued spreading Mobile Remote Access Tools (MRATs)
+- Increase in vulnerabilities in mobile hardware and popular applications
+- Notable vulnerabilities in Qualcomm chips, Instagram, Apple's sign-in system, and WhatsApp
+
+### 8. Cloud Security Challenges
+- 40% increase in cloud market in Q1 2020 due to pandemic-driven adoption
+- Shift from attacking cloud resources to attacking cloud accounts
+- Identity and Access Management (IAM) misconfigurations became prominent
+- Privilege escalation attacks leveraged structural components of cloud infrastructure
+- SolarWinds attackers demonstrated sophisticated techniques to compromise cloud environments
+
+## Global Malware Statistics
+
+### Top Malware Families
+1. **Emotet**: Most distributed malware family despite periodic activity breaks
+2. **Agent Tesla**: Advanced RAT functioning as keylogger and password stealer
+3. **Dridex**: Banking Trojan that targets Windows

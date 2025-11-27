@@ -1,0 +1,83 @@
+{
+    "categories": [
+        "Supply Chain Attacks",
+        "Ransomware",
+        "Social Engineering",
+        "Remote Access Vulnerabilities",
+        "Mobile Threats",
+        "Cloud Security",
+        "Healthcare Attacks",
+        "Banking Trojans",
+        "Cryptomining",
+        "Botnets"
+    ],
+    "risk_levels": [
+        {
+            "category": "Supply Chain Attacks",
+            "level": "Critical",
+            "description": "SolarWinds attack impacted 18,000+ organizations including government agencies"
+        },
+        {
+            "category": "Healthcare Attacks",
+            "level": "Critical",
+            "description": "71% increase in attacks on healthcare sector, targeting COVID-19 research and vaccine development"
+        },
+        {
+            "category": "Ransomware",
+            "level": "High",
+            "description": "Double extortion attacks increased, average ransom payment $233,817 (up 30%)"
+        },
+        {
+            "category": "Remote Access Vulnerabilities",
+            "level": "High",
+            "description": "Significant increase in RDP and VPN attacks due to remote work adoption"
+        }
+    ],
+    "CVEs": [
+        {
+            "id": "CVE-2020-8515",
+            "description": "Draytek Vigor Command Injection - Remote code execution vulnerability affecting 27% of organizations",
+            "severity": "Critical"
+        },
+        {
+            "id": "CVE-2020-5902",
+            "description": "F5 BIG-IP Remote Code Execution - Critical flaw in Traffic Management User Interface",
+            "severity": "Critical"
+        },
+        {
+            "id": "CVE-2020-8193",
+            "description": "Citrix ADC Authentication Bypass - Improper access control allowing unauthenticated access",
+            "severity": "High"
+        }
+    ],
+    "recommendations": [
+        "Implement real-time threat prevention rather than detection-only approaches",
+        "Adopt Zero Trust security architecture across all network segments",
+        "Secure all endpoints including mobile devices, IoT, and cloud workloads",
+        "Consolidate security solutions for better visibility and management",
+        "Maintain up-to-date threat intelligence across all attack surfaces",
+        "Regularly patch remote access systems and VPN infrastructure",
+        "Implement comprehensive email security to prevent phishing and thread hijacking",
+        "Deploy dedicated anti-ransomware solutions with virtual patching capabilities",
+        "Educate employees on vishing and social engineering tactics"
+    ],
+    "references": [
+        {
+            "title": "Check Point 2021 Cyber Security Report",
+            "type": "Primary Source"
+        },
+        {
+            "title": "CISA Advisory on Ransomware Attacks",
+            "url": "https://www.cisa.gov/",
+            "type": "Government Advisory"
+        },
+        {
+            "title": "NSA Top 25 Vulnerabilities Exploited by Chinese Threat Actors",
+            "type": "Intelligence Report"
+        },
+        {
+            "title": "Microsoft Security Response Center - SolarWinds",
+            "type": "Vendor Advisory"
+        }
+    ]
+}
